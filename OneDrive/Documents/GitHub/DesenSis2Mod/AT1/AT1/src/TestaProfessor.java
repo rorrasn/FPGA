@@ -5,7 +5,7 @@ public class TestaProfessor {
         Professor professor = new Professor();
         professor.nome();
         professor.titulo();
-        professor.especializacao;
+        professor.especializacao();
 
 
     }
