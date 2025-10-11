@@ -1,0 +1,45 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_000002e1c6c129c0 .scope module, "suBtrAtorcompleto" "suBtrAtorcompleto" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "cin";
+    .port_info 3 /OUTPUT 1 "s";
+    .port_info 4 /OUTPUT 1 "cout";
+o000002e1c6c46f98 .functor BUFZ 1, C4<z>; HiZ drive
+o000002e1c6c46fc8 .functor BUFZ 1, C4<z>; HiZ drive
+L_000002e1c6c12dd0 .functor XOR 1, o000002e1c6c46f98, o000002e1c6c46fc8, C4<0>, C4<0>;
+o000002e1c6c47148 .functor BUFZ 1, C4<z>; HiZ drive
+L_000002e1c6bfa6e0 .functor XOR 1, L_000002e1c6c12dd0, o000002e1c6c47148, C4<0>, C4<0>;
+L_000002e1c6c132c0 .functor NOT 1, o000002e1c6c46f98, C4<0>, C4<0>, C4<0>;
+L_000002e1c6c13420 .functor AND 1, L_000002e1c6c132c0, o000002e1c6c46fc8, C4<1>, C4<1>;
+L_000002e1c6bfeb50 .functor AND 1, o000002e1c6c46fc8, o000002e1c6c47148, C4<1>, C4<1>;
+L_000002e1c6bfebc0 .functor OR 1, L_000002e1c6c13420, L_000002e1c6bfeb50, C4<0>, C4<0>;
+L_000002e1c6bfec30 .functor NOT 1, o000002e1c6c46f98, C4<0>, C4<0>, C4<0>;
+L_000002e1c6bfeca0 .functor AND 1, L_000002e1c6bfec30, o000002e1c6c47148, C4<1>, C4<1>;
+L_000002e1c6bfed10 .functor OR 1, L_000002e1c6bfebc0, L_000002e1c6bfeca0, C4<0>, C4<0>;
+v000002e1c6bfa640_0 .net "A", 0 0, o000002e1c6c46f98;  0 drivers
+v000002e1c6c12b50_0 .net "B", 0 0, o000002e1c6c46fc8;  0 drivers
+v000002e1c6c12bf0_0 .net *"_ivl_0", 0 0, L_000002e1c6c12dd0;  1 drivers
+v000002e1c6c12c90_0 .net *"_ivl_10", 0 0, L_000002e1c6bfebc0;  1 drivers
+v000002e1c6c12d30_0 .net *"_ivl_12", 0 0, L_000002e1c6bfec30;  1 drivers
+v000002e1c6bfe8e0_0 .net *"_ivl_14", 0 0, L_000002e1c6bfeca0;  1 drivers
+v000002e1c6bfe980_0 .net *"_ivl_4", 0 0, L_000002e1c6c132c0;  1 drivers
+v000002e1c6bfea20_0 .net *"_ivl_6", 0 0, L_000002e1c6c13420;  1 drivers
+v000002e1c6c414b0_0 .net *"_ivl_8", 0 0, L_000002e1c6bfeb50;  1 drivers
+v000002e1c6c41550_0 .net "cin", 0 0, o000002e1c6c47148;  0 drivers
+v000002e1c6c41c30_0 .net "cout", 0 0, L_000002e1c6bfed10;  1 drivers
+v000002e1c6c417d0_0 .net "s", 0 0, L_000002e1c6bfa6e0;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "subtratorcompleto.v";

@@ -1,0 +1,12 @@
+#Start recording tcl command: 9/25/2025 10:54:10
+#Project Location: G:/Meu Drive/Projetos_Verilog/Aula_Pratica_1/Blink_Normal/Projeto; Project name: Projeto
+prj_project new -name "Projeto" -impl "impl1" -dev LFE5U-45F-6BG381C -synthesis "synplify" -lpf "G:/Meu Drive/Projetos_Verilog/Aula_Pratica_1/Blink_Normal/Arquivos/blink.lpf"
+prj_src add "G:/Meu Drive/Projetos_Verilog/Aula_Pratica_1/Blink_Normal/Arquivos/blink.sv"
+prj_project save
+prj_run Export -impl impl1
+prj_run Export -impl impl1
+prj_run Export -impl impl1
+prj_run Export -impl impl1
+prj_run Export -impl impl1
+prj_run Export -impl impl1
+#Stop recording: 9/25/2025 11:20:37

@@ -1,0 +1,6 @@
+#Start recording tcl command: 9/25/2025 11:21:26
+#Project Location: G:/Meu Drive/Projetos_Verilog/Aula_Pratica_1/Blink_Normal/Projeto; Project name: Projeto
+prj_project open "G:/Meu Drive/Projetos_Verilog/Aula_Pratica_1/Blink_Normal/Projeto/Projeto.ldf"
+prj_run Export -impl impl1
+prj_project close
+#Stop recording: 9/25/2025 11:22:12

@@ -1,0 +1,7 @@
+v 4
+file . "maquina_estado.vhd" "15f240d826a93cbb9aad2a32692f242ecb720ec8" "20251004185911.926":
+  entity maquina_estado at 1( 0) + 0 on 21;
+  architecture behavioral of maquina_estado at 18( 457) + 0 on 22;
+file . "maquina_estado_TB.vhd" "f05d3ed5413a97960ba2aca8aa886174c0399a53" "20251004185919.989":
+  entity maquina_estado_tb at 1( 0) + 0 on 23;
+  architecture sim of maquina_estado_tb at 8( 118) + 0 on 24;

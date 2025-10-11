@@ -1,0 +1,10 @@
+v 4
+file . "TB_Registrador_8bit.vhd" "73b44415fee1478035e2b96f5fbb7378905dd5af" "20250918180548.097":
+  entity tb_registrador_8bit at 1( 0) + 0 on 16;
+  architecture test of tb_registrador_8bit at 8( 133) + 0 on 17;
+file . "flipflop_d.vhd" "0a80e4be69679d7c228fdec44e413e8a5914ef16" "20250918180536.829":
+  entity flipflop_d at 1( 0) + 0 on 12;
+  architecture behav of flipflop_d at 13( 223) + 0 on 13;
+file . "Registrador_8bit.vhd" "6bdbb5a1c3fe414b75da7d14c19b399f3f577b9c" "20250918180539.935":
+  entity registrador_8bit at 1( 0) + 0 on 14;
+  architecture structural of registrador_8bit at 13( 286) + 0 on 15;

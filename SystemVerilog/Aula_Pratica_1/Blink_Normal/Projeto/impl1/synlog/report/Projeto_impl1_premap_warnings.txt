@@ -1,0 +1,1 @@
+@W: MT529 :"g:\meu drive\projetos_verilog\aula_pratica_1\blink_normal\arquivos\blink.sv":34:4:34:12|Found inferred clock top|clk which controls 24 sequential elements including cnt[23:0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 

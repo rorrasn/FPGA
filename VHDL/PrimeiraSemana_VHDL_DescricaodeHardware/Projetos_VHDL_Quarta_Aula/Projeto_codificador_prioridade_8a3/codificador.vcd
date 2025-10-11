@@ -1,0 +1,55 @@
+$date
+  Thu Jul 31 18:41:29 2025
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module tb_codificador_prioridade_8a3 $end
+$var reg 8 ! entrada_tb[7:0] $end
+$var reg 3 " saida_tb[2:0] $end
+$var reg 1 # valido_tb $end
+$scope module uut $end
+$var reg 8 $ entrada[7:0] $end
+$var reg 3 % saida[2:0] $end
+$var reg 1 & valido $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b00000000 !
+b000 "
+0#
+b00000000 $
+b000 %
+0&
+#10000000
+b00000001 !
+1#
+b00000001 $
+1&
+#20000000
+b00001010 !
+0#
+b00001010 $
+0&
+#30000000
+b01011010 !
+b01011010 $
+0&
+#40000000
+b10000000 !
+b111 "
+1#
+b10000000 $
+b111 %
+1&
+#50000000

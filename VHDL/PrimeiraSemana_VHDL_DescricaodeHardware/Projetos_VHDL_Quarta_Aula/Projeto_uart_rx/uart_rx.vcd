@@ -1,0 +1,197 @@
+$date
+  Thu Jul 31 19:45:04 2025
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module tb_uart_rx $end
+$var reg 1 ! clk_tb $end
+$var reg 1 " rst_tb $end
+$var reg 1 # rx_tb $end
+$var reg 1 $ rx_ready_tb $end
+$var reg 8 % rx_data_tb[7:0] $end
+$scope module uut $end
+$var reg 1 & clk $end
+$var reg 1 ' rst $end
+$var reg 1 ( rx $end
+$var reg 8 ) rx_data[7:0] $end
+$var reg 1 * rx_ready $end
+$comment state is not handled $end
+$var integer 32 + clk_cnt $end
+$var integer 32 , bit_cnt $end
+$var reg 8 - shift_reg[7:0] $end
+$var reg 1 . rx_sample $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+1"
+1#
+0$
+b00000000 %
+0&
+1'
+1(
+b00000000 )
+0*
+b0 +
+b0 ,
+bUUUUUUUU -
+U.
+#5000000
+1!
+1&
+#10000000
+0!
+0&
+#15000000
+1!
+1&
+#20000000
+0!
+0"
+0&
+0'
+#25000000
+1!
+1&
+#30000000
+0!
+0&
+#35000000
+1!
+1&
+#40000000
+0!
+0&
+#45000000
+1!
+1&
+#50000000
+0!
+0&
+#55000000
+1!
+1&
+#60000000
+0!
+0#
+0&
+0(
+#65000000
+1!
+1&
+#70000000
+0!
+0&
+#75000000
+1!
+1&
+b1 +
+#80000000
+0!
+0&
+#85000000
+1!
+1&
+b10 +
+#90000000
+0!
+0&
+#95000000
+1!
+1&
+b0 +
+#100000000
+0!
+1#
+0&
+1(
+#105000000
+1!
+1&
+b1 +
+#110000000
+0!
+0&
+#115000000
+1!
+1&
+b10 +
+#120000000
+0!
+0&
+#125000000
+1!
+1&
+b11 +
+#130000000
+0!
+0&
+#135000000
+1!
+1&
+b0 +
+b1 ,
+bUUUUUUU1 -
+#140000000
+0!
+0#
+0&
+0(
+#145000000
+1!
+1&
+b1 +
+#150000000
+0!
+0&
+#155000000
+1!
+1&
+b10 +
+#160000000
+0!
+0&
+#165000000
+1!
+1&
+b11 +
+#170000000
+0!
+0&
+#175000000
+1!
+1&
+b0 +
+b10 ,
+bUUUUUU01 -
+#180000000
+0!
+1#
+0&
+1(
+#185000000
+1!
+1&
+b1 +
+#190000000
+0!
+0&
+#195000000
+1!
+1&
+b10 +
+#200000000
+0!
+0&

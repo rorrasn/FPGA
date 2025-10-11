@@ -1,0 +1,122 @@
+// src/tarefa_display_word6.c
+#include "tarefa_display_word_1.h"
+
+#include "pico/stdlib.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "semphr.h"
+
+#include "oled_display.h"
+#include "oled_context.h"
+#include "numeros_medios.h"
+#include "ssd1306_text.h"
+#include "hardware/gpio.h"
+
+#include <stdio.h>
+#include <string.h>
+#include <stdbool.h>
+#include <stdint.h>
+
+// -------- Pino do clock da FPGA --------
+#ifndef GPIO_IN_PIN
+#define GPIO_IN_PIN 18
+#endif
+
+// ======= Render de dígitos MEDIOS (16x24) =======
+#define LARGURA_MED     16
+#define ALTURA_POR_PAG   8
+#define PAGINAS_USADAS   3
+#define PAGINA_DESTINO   5   // desenha nas páginas 5,6,7 (parte inferior)
+
+static void desenhar_cabecalho(void)
+{
+    uint8_t *buf  = oled.ram_buffer;
+    uint8_t w_pix = (uint8_t)oled.width;
+    uint8_t h_pix = (uint8_t)oled.height;
+
+    ssd1306_draw_utf8_multiline(buf, 0, 0, "GPIO18 replicada nos 6 bits", w_pix, h_pix);
+}
+
+static void exibir_bitmap_medio(ssd1306_t *d, uint8_t x, const uint8_t *bmp)
+{
+    for (uint8_t col = 0; col < LARGURA_MED; col++) {
+        for (uint8_t page = 0; page < PAGINAS_USADAS; page++) {
+            size_t index = (size_t)(col * ALTURA_POR_PAG + (PAGINA_DESTINO + page));
+            size_t pos   = (size_t)((PAGINA_DESTINO + page) * d->width + (x + col));
+            if (index < (LARGURA_MED * ALTURA_POR_PAG) && pos < d->bufsize) {
+                d->ram_buffer[pos] = bmp[index];
+            }
+        }
+    }
+}
+
+static inline void exibir_digito_medio_01(ssd1306_t *d, char c, uint8_t x)
+{
+    const uint8_t *bmp = NULL;
+    if (c == '0') bmp = numeros_medios[0];
+    else if (c == '1') bmp = numeros_medios[1];
+    if (bmp) exibir_bitmap_medio(d, x, bmp);
+}
+
+static void desenhar_bits_gpio18(bool level)
+{
+    oled_clear(&oled);
+
+    // Cabeçalho
+    desenhar_cabecalho();
+
+    // Valor replicado em 6 dígitos
+    const char c = level ? '0' : '1';
+
+    const uint8_t largura = LARGURA_MED;     // 16
+    const uint8_t gap     = 2;               // 2 px
+    const uint8_t total_w = (uint8_t)(6 * largura + 5 * gap);
+    uint8_t x0 = (oled.width > total_w) ? (uint8_t)((oled.width - total_w) / 2) : 0;
+
+    uint8_t x = x0;
+    for (int i = 0; i < 6; i++) {
+        exibir_digito_medio_01(&oled, c, x);
+        x = (uint8_t)(x + largura + gap);
+    }
+
+    oled_render(&oled);
+}
+
+// ======= Tarefa =======
+#define PERIOD_MS  80u
+
+static void task_display_word6(void *arg)
+{
+    (void)arg;
+    printf("[OLED] tarefa_display_word6 iniciada (GPIO18 -> OLED)\n");
+
+    // Configura GPIO18 como entrada (sem pull)
+    gpio_init(GPIO_IN_PIN);
+    gpio_set_dir(GPIO_IN_PIN, GPIO_IN);
+    gpio_disable_pulls(GPIO_IN_PIN);
+
+    bool ultimo = 2; // valor inválido para forçar refresh inicial
+    TickType_t dt = pdMS_TO_TICKS(PERIOD_MS);
+
+    for (;;) {
+        bool level = gpio_get(GPIO_IN_PIN);
+
+        if (level != ultimo) {
+            ultimo = level;
+            if (xSemaphoreTake(mutex_oled, pdMS_TO_TICKS(100))) {
+                desenhar_bits_gpio18(level);
+                xSemaphoreGive(mutex_oled);
+            }
+        }
+        vTaskDelay(dt);
+    }
+}
+
+void criar_tarefa_display_word6(UBaseType_t prio, UBaseType_t core_mask)
+{
+    TaskHandle_t th = NULL;
+    BaseType_t ok = xTaskCreate(task_display_word6, "disp6",
+                                1024, NULL, prio, &th);
+    configASSERT(ok == pdPASS);
+    vTaskCoreAffinitySet(th, core_mask);
+}

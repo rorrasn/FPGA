@@ -1,0 +1,1091 @@
+
+Loading design for application trce from file projeto_impl1.ncd.
+Design name: top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LFE5U-45F
+Package:     CABGA381
+Performance: 6
+Loading device for application trce from file 'sa5p45.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
+Package Status:                     Final          Version 1.50.
+Performance Hardware Data Status:   Final          Version 55.1.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.14.0.75.2
+Thu Sep 25 11:01:45 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 6 -sphld m -o Projeto_impl1.twr -gui Projeto_impl1.ncd Projeto_impl1.prf 
+Design file:     projeto_impl1.ncd
+Preference file: projeto_impl1.prf
+Device,speed:    LFE5U-45F,6
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+BLOCK ASYNCPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY PORT "clk" 25.000000 MHz ;
+            516 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 34.632ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[5]  (to clk_c +)
+
+   Delay:               4.944ns  (24.9% logic, 75.1% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.944ns physical path delay SLICE_15 to SLICE_4 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.632ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.859     R52C22B.F1 to    R53C20D.LSR cnt7 (to clk_c)
+                  --------
+                    4.944   (24.9% logic, 75.1% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C20D.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 34.632ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[12]  (to clk_c +)
+                   FF                        cnt[11]
+
+   Delay:               4.944ns  (24.9% logic, 75.1% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.944ns physical path delay SLICE_15 to SLICE_7 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.632ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.859     R52C22B.F1 to    R53C21C.LSR cnt7 (to clk_c)
+                  --------
+                    4.944   (24.9% logic, 75.1% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C21C.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 34.632ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[13]  (to clk_c +)
+
+   Delay:               4.944ns  (24.9% logic, 75.1% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.944ns physical path delay SLICE_15 to SLICE_8 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.632ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.859     R52C22B.F1 to    R53C21D.LSR cnt7 (to clk_c)
+                  --------
+                    4.944   (24.9% logic, 75.1% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C21D.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 34.644ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[23]  (to clk_c +)
+
+   Delay:               4.932ns  (25.0% logic, 75.0% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.932ns physical path delay SLICE_15 to SLICE_0 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.644ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.847     R52C22B.F1 to    R53C23A.LSR cnt7 (to clk_c)
+                  --------
+                    4.932   (25.0% logic, 75.0% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23A.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 34.865ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[18]  (to clk_c +)
+                   FF                        cnt[17]
+
+   Delay:               4.711ns  (26.2% logic, 73.8% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.711ns physical path delay SLICE_15 to SLICE_10 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.865ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.626     R52C22B.F1 to    R53C22B.LSR cnt7 (to clk_c)
+                  --------
+                    4.711   (26.2% logic, 73.8% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C22B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 34.865ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[20]  (to clk_c +)
+                   FF                        cnt[19]
+
+   Delay:               4.711ns  (26.2% logic, 73.8% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.711ns physical path delay SLICE_15 to SLICE_11 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.865ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.626     R52C22B.F1 to    R53C22C.LSR cnt7 (to clk_c)
+                  --------
+                    4.711   (26.2% logic, 73.8% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C22C.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 34.865ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[21]  (to clk_c +)
+
+   Delay:               4.711ns  (26.2% logic, 73.8% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.711ns physical path delay SLICE_15 to SLICE_12 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.865ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.626     R52C22B.F1 to    R53C22D.LSR cnt7 (to clk_c)
+                  --------
+                    4.711   (26.2% logic, 73.8% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_12:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C22D.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 34.865ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[14]  (from clk_c +)
+   Destination:    FF         Data in        cnt[15]  (to clk_c +)
+
+   Delay:               4.711ns  (26.2% logic, 73.8% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.711ns physical path delay SLICE_15 to SLICE_9 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 34.865ns
+
+ Physical Path Details:
+
+      Data path SLICE_15 to SLICE_9:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C23B.CLK to     R53C23B.Q0 SLICE_15 (from clk_c)
+ROUTE         3     1.427     R53C23B.Q0 to     R52C20B.B1 cnt[14]
+CTOF_DEL    ---     0.236     R52C20B.B1 to     R52C20B.F1 SLICE_23
+ROUTE         1     0.823     R52C20B.F1 to     R52C23C.C0 cnt7_0_a4_10
+CTOF_DEL    ---     0.236     R52C23C.C0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.626     R52C22B.F1 to    R53C22A.LSR cnt7 (to clk_c)
+                  --------
+                    4.711   (26.2% logic, 73.8% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_15:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C23B.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_9:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C22A.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 35.031ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[13]  (from clk_c +)
+   Destination:    FF         Data in        cnt[5]  (to clk_c +)
+
+   Delay:               4.545ns  (27.1% logic, 72.9% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.545ns physical path delay SLICE_8 to SLICE_4 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 35.031ns
+
+ Physical Path Details:
+
+      Data path SLICE_8 to SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C21D.CLK to     R53C21D.Q0 SLICE_8 (from clk_c)
+ROUTE         3     1.065     R53C21D.Q0 to     R52C21C.C1 cnt[13]
+CTOF_DEL    ---     0.236     R52C21C.C1 to     R52C21C.F1 SLICE_22
+ROUTE         1     0.786     R52C21C.F1 to     R52C23C.A0 cnt7_0_a4_9
+CTOF_DEL    ---     0.236     R52C23C.A0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.859     R52C22B.F1 to    R53C20D.LSR cnt7 (to clk_c)
+                  --------
+                    4.545   (27.1% logic, 72.9% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C21D.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C20D.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 35.031ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[13]  (from clk_c +)
+   Destination:    FF         Data in        cnt[12]  (to clk_c +)
+                   FF                        cnt[11]
+
+   Delay:               4.545ns  (27.1% logic, 72.9% route), 4 logic levels.
+
+ Constraint Details:
+
+      4.545ns physical path delay SLICE_8 to SLICE_7 meets
+     40.000ns delay constraint less
+      0.000ns skew and
+      0.424ns LSR_SET requirement (totaling 39.576ns) by 35.031ns
+
+ Physical Path Details:
+
+      Data path SLICE_8 to SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.525    R53C21D.CLK to     R53C21D.Q0 SLICE_8 (from clk_c)
+ROUTE         3     1.065     R53C21D.Q0 to     R52C21C.C1 cnt[13]
+CTOF_DEL    ---     0.236     R52C21C.C1 to     R52C21C.F1 SLICE_22
+ROUTE         1     0.786     R52C21C.F1 to     R52C23C.A0 cnt7_0_a4_9
+CTOF_DEL    ---     0.236     R52C23C.A0 to     R52C23C.F0 SLICE_21
+ROUTE         1     0.602     R52C23C.F0 to     R52C22B.C1 cnt7_0_a4_16
+CTOF_DEL    ---     0.236     R52C22B.C1 to     R52C22B.F1 SLICE_18
+ROUTE         9     0.859     R52C22B.F1 to    R53C21C.LSR cnt7 (to clk_c)
+                  --------
+                    4.545   (27.1% logic, 72.9% route), 4 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C21D.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     2.627       P3.PADDI to    R53C21C.CLK clk_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+Report:  186.289MHz is the maximum frequency for this preference.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference                              |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY PORT "clk" 25.000000 MHz ;    |   25.000 MHz|  186.289 MHz|   4  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_c   Source: clk.PAD   Loads: 16
+   Covered under: FREQUENCY PORT "clk" 25.000000 MHz ;
+
+
+Timing summary (Setup):
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 516 paths, 1 nets, and 117 connections (82.98% coverage)
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.14.0.75.2
+Thu Sep 25 11:01:45 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 6 -sphld m -o Projeto_impl1.twr -gui Projeto_impl1.ncd Projeto_impl1.prf 
+Design file:     projeto_impl1.ncd
+Preference file: projeto_impl1.prf
+Device,speed:    LFE5U-45F,m
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+BLOCK ASYNCPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY PORT "clk" 25.000000 MHz ;
+            516 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 0.193ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[0]  (from clk_c +)
+   Destination:    FF         Data in        cnt[0]  (to clk_c +)
+
+   Delay:               0.312ns  (76.9% logic, 23.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.312ns physical path delay SLICE_13 to SLICE_13 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.193ns
+
+ Physical Path Details:
+
+      Data path SLICE_13 to SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R52C20C.CLK to     R52C20C.Q0 SLICE_13 (from clk_c)
+ROUTE         3     0.072     R52C20C.Q0 to     R52C20C.C0 cnt[0]
+CTOF_DEL    ---     0.076     R52C20C.C0 to     R52C20C.F0 SLICE_13
+ROUTE         1     0.000     R52C20C.F0 to    R52C20C.DI0 cnt_i[0] (to clk_c)
+                  --------
+                    0.312   (76.9% logic, 23.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R52C20C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R52C20C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.276ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[20]  (from clk_c +)
+   Destination:    FF         Data in        cnt[20]  (to clk_c +)
+
+   Delay:               0.395ns  (60.5% logic, 39.5% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.395ns physical path delay SLICE_11 to SLICE_11 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.276ns
+
+ Physical Path Details:
+
+      Data path SLICE_11 to SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R53C22C.CLK to     R53C22C.Q1 SLICE_11 (from clk_c)
+ROUTE         3     0.156     R53C22C.Q1 to     R53C22C.A1 cnt[20]
+CTOF_DEL    ---     0.076     R53C22C.A1 to     R53C22C.F1 SLICE_11
+ROUTE         1     0.000     R53C22C.F1 to    R53C22C.DI1 cnt_3[20] (to clk_c)
+                  --------
+                    0.395   (60.5% logic, 39.5% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C22C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C22C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.276ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[4]  (from clk_c +)
+   Destination:    FF         Data in        cnt[4]  (to clk_c +)
+
+   Delay:               0.395ns  (60.5% logic, 39.5% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.395ns physical path delay SLICE_3 to SLICE_3 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.276ns
+
+ Physical Path Details:
+
+      Data path SLICE_3 to SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R53C20C.CLK to     R53C20C.Q1 SLICE_3 (from clk_c)
+ROUTE         3     0.156     R53C20C.Q1 to     R53C20C.A1 cnt[4]
+CTOF_DEL    ---     0.076     R53C20C.A1 to     R53C20C.F1 SLICE_3
+ROUTE         1     0.000     R53C20C.F1 to    R53C20C.DI1 un2_cnt_cry_3_0_S1 (to clk_c)
+                  --------
+                    0.395   (60.5% logic, 39.5% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C20C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C20C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.276ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[12]  (from clk_c +)
+   Destination:    FF         Data in        cnt[12]  (to clk_c +)
+
+   Delay:               0.395ns  (60.5% logic, 39.5% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.395ns physical path delay SLICE_7 to SLICE_7 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.276ns
+
+ Physical Path Details:
+
+      Data path SLICE_7 to SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R53C21C.CLK to     R53C21C.Q1 SLICE_7 (from clk_c)
+ROUTE         3     0.156     R53C21C.Q1 to     R53C21C.A1 cnt[12]
+CTOF_DEL    ---     0.076     R53C21C.A1 to     R53C21C.F1 SLICE_7
+ROUTE         1     0.000     R53C21C.F1 to    R53C21C.DI1 cnt_3[12] (to clk_c)
+                  --------
+                    0.395   (60.5% logic, 39.5% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C21C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C21C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.282ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[18]  (from clk_c +)
+   Destination:    FF         Data in        cnt[18]  (to clk_c +)
+
+   Delay:               0.401ns  (59.6% logic, 40.4% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.401ns physical path delay SLICE_10 to SLICE_10 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.282ns
+
+ Physical Path Details:
+
+      Data path SLICE_10 to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R53C22B.CLK to     R53C22B.Q1 SLICE_10 (from clk_c)
+ROUTE         3     0.162     R53C22B.Q1 to     R53C22B.B1 cnt[18]
+CTOF_DEL    ---     0.076     R53C22B.B1 to     R53C22B.F1 SLICE_10
+ROUTE         1     0.000     R53C22B.F1 to    R53C22B.DI1 cnt_3[18] (to clk_c)
+                  --------
+                    0.401   (59.6% logic, 40.4% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C22B.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C22B.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.282ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[2]  (from clk_c +)
+   Destination:    FF         Data in        cnt[2]  (to clk_c +)
+
+   Delay:               0.401ns  (59.6% logic, 40.4% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.401ns physical path delay SLICE_2 to SLICE_2 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.282ns
+
+ Physical Path Details:
+
+      Data path SLICE_2 to SLICE_2:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R53C20B.CLK to     R53C20B.Q1 SLICE_2 (from clk_c)
+ROUTE         2     0.162     R53C20B.Q1 to     R53C20B.B1 cnt[2]
+CTOF_DEL    ---     0.076     R53C20B.B1 to     R53C20B.F1 SLICE_2
+ROUTE         1     0.000     R53C20B.F1 to    R53C20B.DI1 un2_cnt_cry_1_0_S1 (to clk_c)
+                  --------
+                    0.401   (59.6% logic, 40.4% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_2:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C20B.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_2:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C20B.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.282ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[8]  (from clk_c +)
+   Destination:    FF         Data in        cnt[8]  (to clk_c +)
+
+   Delay:               0.401ns  (59.6% logic, 40.4% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.401ns physical path delay SLICE_5 to SLICE_5 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.282ns
+
+ Physical Path Details:
+
+      Data path SLICE_5 to SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R53C21A.CLK to     R53C21A.Q1 SLICE_5 (from clk_c)
+ROUTE         2     0.162     R53C21A.Q1 to     R53C21A.B1 cnt[8]
+CTOF_DEL    ---     0.076     R53C21A.B1 to     R53C21A.F1 SLICE_5
+ROUTE         1     0.000     R53C21A.F1 to    R53C21A.DI1 un2_cnt_cry_7_0_S1 (to clk_c)
+                  --------
+                    0.401   (59.6% logic, 40.4% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C21A.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C21A.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.343ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[3]  (from clk_c +)
+   Destination:    FF         Data in        cnt[3]  (to clk_c +)
+
+   Delay:               0.462ns  (51.9% logic, 48.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.462ns physical path delay SLICE_3 to SLICE_3 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.343ns
+
+ Physical Path Details:
+
+      Data path SLICE_3 to SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R53C20C.CLK to     R53C20C.Q0 SLICE_3 (from clk_c)
+ROUTE         2     0.222     R53C20C.Q0 to     R53C20C.A0 cnt[3]
+CTOF_DEL    ---     0.076     R53C20C.A0 to     R53C20C.F0 SLICE_3
+ROUTE         1     0.000     R53C20C.F0 to    R53C20C.DI0 un2_cnt_cry_3_0_S0 (to clk_c)
+                  --------
+                    0.462   (51.9% logic, 48.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C20C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C20C.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.349ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[23]  (from clk_c +)
+   Destination:    FF         Data in        cnt[23]  (to clk_c +)
+
+   Delay:               0.468ns  (51.3% logic, 48.7% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.468ns physical path delay SLICE_0 to SLICE_0 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.349ns
+
+ Physical Path Details:
+
+      Data path SLICE_0 to SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R53C23A.CLK to     R53C23A.Q0 SLICE_0 (from clk_c)
+ROUTE         3     0.228     R53C23A.Q0 to     R53C23A.B0 cnt[23]
+CTOF_DEL    ---     0.076     R53C23A.B0 to     R53C23A.F0 SLICE_0
+ROUTE         1     0.000     R53C23A.F0 to    R53C23A.DI0 cnt_3[23] (to clk_c)
+                  --------
+                    0.468   (51.3% logic, 48.7% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C23A.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C23A.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.349ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              cnt[17]  (from clk_c +)
+   Destination:    FF         Data in        cnt[17]  (to clk_c +)
+
+   Delay:               0.468ns  (51.3% logic, 48.7% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.468ns physical path delay SLICE_10 to SLICE_10 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.349ns
+
+ Physical Path Details:
+
+      Data path SLICE_10 to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R53C22B.CLK to     R53C22B.Q0 SLICE_10 (from clk_c)
+ROUTE         3     0.228     R53C22B.Q0 to     R53C22B.B0 cnt[17]
+CTOF_DEL    ---     0.076     R53C22B.B0 to     R53C22B.F0 SLICE_10
+ROUTE         1     0.000     R53C22B.F0 to    R53C22B.DI0 cnt_3[17] (to clk_c)
+                  --------
+                    0.468   (51.3% logic, 48.7% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C22B.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        16     0.787       P3.PADDI to    R53C22B.CLK clk_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference(MIN Delays)                  |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY PORT "clk" 25.000000 MHz ;    |            -|            -|   2  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_c   Source: clk.PAD   Loads: 16
+   Covered under: FREQUENCY PORT "clk" 25.000000 MHz ;
+
+
+Timing summary (Hold):
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 516 paths, 1 nets, and 117 connections (82.98% coverage)
+
+
+
+Timing summary (Setup and Hold):
+---------------
+
+Timing errors: 0 (setup), 0 (hold)
+Score: 0 (setup), 0 (hold)
+Cumulative negative slack: 0 (0+0)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+

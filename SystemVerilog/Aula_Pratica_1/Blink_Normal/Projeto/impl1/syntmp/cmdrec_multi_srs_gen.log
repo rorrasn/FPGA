@@ -1,0 +1,7 @@
+C:\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe  -link  -top  top  -multisrs  "G:\Meu Drive\Projetos_Verilog\Aula_Pratica_1\Blink_Normal\Projeto\impl1\synwork\Projeto_impl1_comp.srs"  -osyn  "G:\Meu Drive\Projetos_Verilog\Aula_Pratica_1\Blink_Normal\Projeto\impl1\synwork\Projeto_impl1_mult.srs"  -log  "G:\Meu Drive\Projetos_Verilog\Aula_Pratica_1\Blink_Normal\Projeto\impl1\synlog\Projeto_impl1_multi_srs_gen.srr" 
+relcom:C:\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe -link -top top -multisrs "G:\Meu Drive\Projetos_Verilog\Aula_Pratica_1\Blink_Normal\Projeto\impl1\synwork\Projeto_impl1_comp.srs" -osyn "G:\Meu Drive\Projetos_Verilog\Aula_Pratica_1\Blink_Normal\Projeto\impl1\synwork\Projeto_impl1_mult.srs" -log "G:\Meu Drive\Projetos_Verilog\Aula_Pratica_1\Blink_Normal\Projeto\impl1\synlog\Projeto_impl1_multi_srs_gen.srr"
+rc:0 success:1 runtime:6
+file:..\synwork\projeto_impl1_comp.srs|io:i|time:1758808641|size:2568|exec:0|csum:644ECEFCF478E6FD12E8A8DBC31CB8FA
+file:..\synwork\projeto_impl1_mult.srs|io:o|time:1758808658|size:2342|exec:0|csum:
+file:..\synlog\projeto_impl1_multi_srs_gen.srr|io:o|time:1758808659|size:1045|exec:0|csum:
+file:c:\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe|io:i|time:1727134362|size:10549248|exec:1|csum:D91EA53737F6BC51A484A15DD0EB29F5

@@ -1,0 +1,54 @@
+$date
+  Tue Jul 29 21:18:24 2025
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module tb_comparador_4bits $end
+$var reg 4 ! a[3:0] $end
+$var reg 4 " b[3:0] $end
+$var reg 1 # maior $end
+$var reg 1 $ igual $end
+$scope module dut $end
+$var reg 4 % a[3:0] $end
+$var reg 4 & b[3:0] $end
+$var reg 1 ' maior $end
+$var reg 1 ( igual $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b0001 !
+b0000 "
+1#
+0$
+b0001 %
+b0000 &
+1'
+0(
+#10000000
+b0010 !
+b0010 "
+0#
+1$
+b0010 %
+b0010 &
+0'
+1(
+#20000000
+b0011 !
+b0100 "
+0$
+b0011 %
+b0100 &
+0(
+#30000000
